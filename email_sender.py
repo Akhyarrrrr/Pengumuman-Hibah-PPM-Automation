@@ -34,7 +34,7 @@ def send_email(
     from_addr = (smtp_user or "").strip()
     msg["From"] = f"{sender_name} <{from_addr}>" if from_addr else sender_name
     msg["To"] = recipient_email
-    msg["Subject"] = f"Pengumuman Hasil Seleksi Hibah PPM PTNBH USK 2026 - {recipient_name}"
+    msg["Subject"] = f"Pengumuman Hibah Kompetitif Penelitian Unggulan USK 2026 - {recipient_name}"
 
     extra = (body_extra or "").strip()
     extra_block = f"\n{extra}\n" if extra else ""
@@ -43,14 +43,14 @@ def send_email(
 {fakultas}
 Universitas Syiah Kuala
 {extra_block}
-Sehubungan dengan telah selesainya proses seleksi proposal Program Hibah Kompetitif Penelitian dan Pengabdian kepada Masyarakat sumber dana PTNBH USK pendanaan tahun 2026, maka bersama ini kami sampaikan hasil seleksi tersebut melalui lampiran surat ini.
+Sehubungan dengan telah selesainya proses seleksi proposal Program Hibah Kompetitif Penelitian Unggulan USK pendanaan tahun 2026, maka bersama ini kami sampaikan hasil seleksi tersebut melalui lampiran surat ini.
 
 Informasi status pendanaan proposal dapat diakses melalui akun SIMPPM (simppm.usk.ac.id) masing-masing pengusul pada menu "rekap pengusul".
 
 Lembaga Penelitian dan Pengabdian kepada Masyarakat Universitas Syiah Kuala menyampaikan terima kasih kepada seluruh pengusul yang telah berpartisipasi, serta mengucapkan selamat kepada para pelaksana/penerima pendanaan.
 
 Selanjutnya perlu kami sampaikan bahwa mekanisme penyaluran dana dapat dilihat pada link berikut:
-https://lppm.usk.ac.id/wp-content/uploads/2026/06/805.-Pengumuman-Pelaksana-Penerima-Hibah-PPM-Dana-PTNBH-2026.pdf
+https://s.id/Pengumuman_PUU-B-2026
 
 Hormat kami,
 {sender_name}

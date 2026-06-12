@@ -49,7 +49,7 @@ def _get_pdf_data():
 # ── Page config ───────────────────────────────────────────────────────────────
 
 st.set_page_config(
-    page_title="Pengumuman Hibah PPM USK 2026",
+    page_title="Pengumuman Hibah Kompetitif Penelitian Unggulan USK 2026",
     page_icon="🎓",
     layout="wide",
 )
@@ -75,7 +75,7 @@ st.markdown("""
 
 st.markdown("""
 <div class="main-header">
-    <h1>🎓 Pengumuman Pelaksanaan/Penerimaan Hibah PPM</h1>
+    <h1>🎓 Pengumuman Pelaksanaan/Penerimaan Hibah Kompetitif Penelitian Unggulan USK 2026</h1>
     <p>Sistem otomasi pembuatan & pengiriman surat pengumuman hasil seleksi ke masing-masing pengusul — LPPM USK 2026</p>
 </div>
 """, unsafe_allow_html=True)

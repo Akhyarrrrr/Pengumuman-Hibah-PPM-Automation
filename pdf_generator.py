@@ -24,8 +24,8 @@ LOGO_PATH = _BASE / "logo.png"
 MANIFEST_FILENAME = "ppm_pdf_manifest.json"
 ZIP_FILENAME = "semua_pengumuman_ppm.zip"
 
-LINK_URL = "https://lppm.usk.ac.id/wp-content/uploads/2026/06/805.-Pengumuman-Pelaksana-Penerima-Hibah-PPM-Dana-PTNBH-2026.pdf"
-LINK_SHORT = "lppm.usk.ac.id/pengumuman-hibah-ppm-2026"
+LINK_URL = "https://lppm.usk.ac.id/wp-content/uploads/2026/06/807.-Pengumuman-Pelaksana-Hibah-PUUB-Tahun-2026.pdf"
+LINK_SHORT = "lppm.usk.ac.id/pengumuman-PUU-B-2026"
 
 
 # ── Manifest helpers ──────────────────────────────────────────────────────────
@@ -289,7 +289,7 @@ def build_pdf_for_person(nama: str, nip: str, fakultas: str, rows: list) -> byte
     # ── Narasi pembuka ────────────────────────────────────────────────────────
     story.append(Paragraph(
         "Sehubungan dengan telah selesainya proses seleksi proposal Program Hibah Kompetitif "
-        "Penelitian dan Pengabdian kepada Masyarakat sumber dana PTNBH USK pendanaan tahun 2026, "
+        "Penelitian Unggulan USK pendanaan tahun 2026, "
         "maka bersama ini kami sampaikan hasil seleksi tersebut sebagai berikut:",
         s_body,
     ))
